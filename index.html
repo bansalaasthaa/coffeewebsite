@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Shop</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="all-content">
+  <nav class="navbar custom-navbar">
+    <div class="container-fluid align-items-center">
+      <a class="navbar-brand brand-text" href="#home">
+  Aastha's <span> Coffee Junction</span>
+</a>
+
+
+      <ul class="navbar-nav flex-row gap-3">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#product">Product</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="#blogs">Blogs</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home" class="home-section">
+    <div class="home-content">
+      <h3>Good coffee makes <br> good mornings!</h3>
+      <p>We brew it fresh, you enjoy it hot.</p>
+      <button class="btn home-btn">Order Coffee</button>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2 class="section-heading">About <span>Us</span></h2>
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <div class="card">
+            <img src="./images/about.png" class="img-fluid rounded">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h3>What Makes Our Coffee Special?</h3><br>
+          <p>
+            Our coffee is crafted using carefully selected beans sourced from renowned Indian coffee regions like Coorg, Chikmagalur, and Araku Valley. Each batch is freshly roasted to preserve natural aroma and flavor, ensuring a rich and balanced taste in every cup.
+            <br><br>
+            We focus on traditional brewing techniques combined with modern café standards to deliver coffee that feels authentic, comforting, and consistently high in quality.
+          </p>
+          <button class="btn outline-btn">Our Story</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="top-cards">
+    <h2 class="section-heading">Top <span>Categories</span></h2>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+  <div class="category-card">
+    <img src="./images/c1.png" class="img-fluid">
+
+    <div class="category-overlay">
+      <p>Espresso, Latte, Cappuccino</p>
+    </div>
+  </div>
+</div>
+
+        <div class="col-md-4">
+  <div class="category-card">
+    <img src="./images/c2.png" class="img-fluid">
+
+    <div class="category-overlay">
+      <p>Filter, Decoction, Strong</p>
+    </div>
+  </div>
+</div>
+
+        <div class="col-md-4">
+  <div class="category-card">
+    <img src="./images/c3.png" class="img-fluid">
+
+    <div class="category-overlay">
+      <p>Arabica, Robusta, Blends</p>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <h2 class="menu-heading">Menu</h2>
+
+      <div class="row g-4 mt-4">
+        <div class="col-md-3">
+          <div class="card menu-card">
+            <img src="./images/m1.png" class="card-img-top">
+            <div class="card-body text-center">
+              <h3>Classic Filter Coffee</h3>
+              <p>Rs. 120 <i class="fa-solid fa-cart-shopping"></i></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card menu-card">
+            <img src="./images/m2.png" class="card-img-top">
+            <div class="card-body text-center">
+              <h3>Coorg Arabica Brew</h3>
+              <p>Rs. 180 <i class="fa-solid fa-cart-shopping"></i></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card menu-card">
+            <img src="./images/m3.png" class="card-img-top">
+            <div class="card-body text-center">
+              <h3>Bengaluru Cafe Latte</h3>
+              <p>Rs. 220 <i class="fa-solid fa-cart-shopping"></i></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card menu-card">
+            <img src="./images/m4.png" class="card-img-top">
+            <div class="card-body text-center">
+              <h3>Spiced Cappuccino</h3>
+              <p>Rs. 240 <i class="fa-solid fa-cart-shopping"></i></p>
+            </div>
+          </div>
+        </div>
+        </div>
+    </div>
+
+  </section>
+
+  <section id="product" class="product-section">
+    <div class="container">
+      <h2 class="menu-heading">Products</h2>
+      <div class="row g-4 mt-4">
+
+        <div class="col-md-3">
+          <div class="card menu-card">
+            <img src="./images/p1.webp" class="card-img-top">
+            <div class="card-body text-center">
+              <h3>Nescafe Dark Roast</h3>
+              <p>Rs. 200 <i class="fa-solid fa-cart-shopping"></i></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card menu-card">
+            <img src="./images/p2.png" class="card-img-top">
+            <div class="card-body text-center">
+              <h3>Cappuccino Coffee</h3>
+              <p>Rs. 350 <i class="fa-solid fa-cart-shopping"></i></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card menu-card">
+            <img src="./images/p3.png" class="card-img-top">
+            <div class="card-body text-center">
+              <h3>Black Coffee</h3>
+              <p>Rs. 330 <i class="fa-solid fa-cart-shopping"></i></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card menu-card">
+            <img src="./images/p4.png" class="card-img-top">
+            <div class="card-body text-center">
+              <h3>Decaf Coffee</h3>
+              <p>Rs. 250 <i class="fa-solid fa-cart-shopping"></i></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<section id="contact" class="contact-section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+
+        <div class="contact-card">
+          <h2 class="section-heading text-center">
+            Contact <span>Us</span>
+          </h2>
+
+          <p class="contact-subtext text-center">
+            Have a question or want to place a bulk order? We’d love to hear from you.
+          </p>
+
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control custom-input" placeholder="Your Name">
+            </div>
+
+            <div class="mb-3">
+              <input type="email" class="form-control custom-input" placeholder="Email Address">
+            </div>
+
+            <div class="mb-3">
+              <input type="tel" class="form-control custom-input" placeholder="Contact Number">
+            </div>
+
+            <div class="mb-4">
+              <textarea rows="4" class="form-control custom-input" placeholder="Your Message"></textarea>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="btn contact-btn">
+                Send Message
+              </button>
+            </div>
+          </form>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="blogs" class="blogs-section">
+  <h2 class="section-heading">Latest <span>Blogs</span></h2>
+  <!-- Took help for carousel implementation from Bootstrap 5 official documentation -->
+  <div id="blogCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./images/b1.png" class="card-img-top">
+                <div class="card-body">
+                  <h3>Inside a Modern Indian Cafe</h3>
+                  <h5>Aastha / 6 March 2020</h5>
+                  <p>Explore how Indian cafés blend tradition with modern vibes.</p>
+                  <button class="btn blog-btn">Read More</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./images/b2.png" class="card-img-top">
+                <div class="card-body">
+                  <h3>Rise of Cafe Culture in India</h3>
+                  <h5>Ayush / 12 April 2020</h5>
+                  <p>Cafés have become social and work hubs across Indian cities.</p>
+                  <button class="btn blog-btn">Read More</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./images/b3.png" class="card-img-top">
+                <div class="card-body">
+                  <h3>Arabica vs Robusta</h3>
+                  <h5>Vanshaj / 1 June 2020</h5>
+                  <p>Understanding India’s most loved coffee beans.</p>
+                  <button class="btn blog-btn">Read More</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <div class="container">
+          <div class="row g-4">
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./images/b4.png" class="card-img-top">
+                <div class="card-body">
+                  <h3>Filter Coffee Tradition</h3>
+                  <h5>Paras / 20 May 2020</h5>
+                  <p>How filter coffee became an Indian household staple.</p>
+                  <button class="btn blog-btn">Read More</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./images/b5.png" class="card-img-top">
+                <div class="card-body">
+                  <h3>Best Coffee Regions in India</h3>
+                  <h5>Vaibhav / 5 July 2020</h5>
+                  <p>Coorg, Chikmagalur & Araku Valley explained.</p>
+                  <button class="btn blog-btn">Read More</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="./images/b6.png" class="card-img-top">
+                <div class="card-body">
+                  <h3>Cafes as Workspaces</h3>
+                  <h5>Rashi / 18 Aug 2020</h5>
+                  <p>Why Indian freelancers prefer cafes to offices.</p>
+                  <button class="btn blog-btn">Read More</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button"
+      data-bs-target="#blogCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button"
+      data-bs-target="#blogCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-left">
+        <p>Aastha's Coffee Junction</p>
+      </div>
+
+      <div class="footer-center">
+        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+
+      <div class="footer-right">
+        <p>Made by Aastha</p>
+      </div>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
